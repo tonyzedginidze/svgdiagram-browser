@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "SVG Diagram",
-  "version": "0.1.0",
-  "description": "Create and export diagrams with free makers or optional AI.",
+  "version": "0.2.0",
+  "description": "Browse diagram templates, restyle and save them as SVG, or generate one with optional AI.",
   "homepage_url": "https://svgdiagram.ai/",
   "permissions": [
     "contextMenus",
